@@ -2139,6 +2139,144 @@ window.AMIMONO_DATA = {
       "evidence": "contemporary-maker-example",
       "shape": "光沢のあるメタリック糸をかぎ針で編み、足の甲を覆う透け感のあるジェリーシューズ風の靴を作る。",
       "note": "韓国公的媒体の実作者制作例。耐久性・滑りやすさ・屋外使用の安全性は検証していない。2026年8月に個別の靴が急上昇したという根拠ではない。"
+    },
+    {
+      "id": "sheep-bonnet-rino-2026",
+      "groupId": "sheep-baby-bonnet",
+      "canonicalName": "垂れ耳ひつじのボンネット",
+      "name": "垂れ耳ひつじのベビーボンネット",
+      "english": "Floppy-Ear Sheep Crochet Baby Bonnet",
+      "category": "帽子・頭",
+      "region": "日本",
+      "tags": [
+        "ひつじ",
+        "羊",
+        "ボンネット",
+        "垂れ耳",
+        "ベビー",
+        "2027年干支"
+      ],
+      "firstYear": 2026,
+      "status": "past",
+      "sourceType": "article",
+      "sourceUrl": "https://nlab.itmedia.co.jp/cont/articles/4103055/",
+      "sourceLabel": "ねとらぼ 2026-11-28 同時代Instagram反響記事",
+      "published": "2026-11-28",
+      "checked": "2026-12-03",
+      "views": null,
+      "likes": null,
+      "evidence": "contemporary-social-response",
+      "shape": "ふわもこのボンネットに、左右に垂れ下がる立体的な羊の耳とあご紐を付けた赤ちゃん用の帽子。",
+      "note": "作家RINOのInstagram制作投稿が記事時点86万9000回以上再生、1万件以上のいいね。2027年の干支を意識した作品。数字は投稿の累計で11月の再生数ではない。"
+    },
+    {
+      "id": "crochet-scrunchie-rohitha-2026-11",
+      "groupId": "crochet-scrunchie",
+      "name": "赤縁フリルの編みシュシュ（インド）",
+      "english": "Ruffled Crochet Scrunchie",
+      "category": "アクセサリー",
+      "region": "インド",
+      "tags": [
+        "シュシュ",
+        "ヘアゴム",
+        "フリル",
+        "赤白",
+        "crochet by Rohi"
+      ],
+      "firstYear": 2024,
+      "status": "past",
+      "sourceType": "article",
+      "sourceUrl": "https://nlab.itmedia.co.jp/cont/articles/4096091/",
+      "sourceLabel": "ねとらぼ 2026-11-24 Instagram反響取材",
+      "published": "2026-11-24",
+      "checked": "2026-12-03",
+      "views": null,
+      "likes": null,
+      "evidence": "contemporary-social-response",
+      "shape": "細編みの土台に長編みで増やし目をして、大きく波打つ二層のフリルを付けたヘアゴム。",
+      "note": "インド在住Rohitha Crochet & AmigurumiのInstagram投稿は記事時点260万回以上再生、4万6000件以上のいいね。新機構ではなく定番編みシュシュの反響なので既存groupIdに統合。"
+    },
+    {
+      "id": "bouquet-blanket-osmanthus-tsumugi-2026-11",
+      "groupId": "bouquet-blanket",
+      "name": "キンモクセイのブーケブランケット",
+      "english": "Osmanthus Flower Bouquet Blanket",
+      "category": "雑貨",
+      "region": "日本",
+      "tags": [
+        "キンモクセイ",
+        "花束",
+        "ブランケット",
+        "秋",
+        "変形"
+      ],
+      "firstYear": 2025,
+      "status": "past",
+      "sourceType": "article",
+      "sourceUrl": "https://nlab.itmedia.co.jp/cont/articles/4094074/",
+      "sourceLabel": "ねとらぼ 2026-11-17 再注目の制作動画を紹介",
+      "published": "2026-11-17",
+      "checked": "2026-12-03",
+      "views": null,
+      "likes": null,
+      "evidence": "contemporary-coverage",
+      "shape": "円形ブランケットの周りに橙色と黄色の小さなキンモクセイと葉を編み付け、まとめると花束になる。",
+      "note": "TSUMUGIのブーケブランケット制作動画が記事執筆時点4万4000回以上再生。作者・花種は異なるがブランケットから花束に変わる機構は既存groupIdと共通。11月の紹介時点で注目、ピークは不明。"
+    },
+    {
+      "id": "overcap-earflaps-kumamiki-2026-11",
+      "groupId": "overcap-earflaps",
+      "name": "海外で流行のキャップ用イヤーフラップを編むVlog",
+      "english": "Crochet Earflaps Over a Baseball Cap",
+      "category": "帽子・頭",
+      "region": "日本",
+      "tags": [
+        "後付け耳当て",
+        "野球帽",
+        "イヤーフラップ",
+        "Vlog",
+        "継続注目"
+      ],
+      "firstYear": 2026,
+      "status": "past",
+      "sourceType": "article",
+      "sourceUrl": "https://yutura.net/channel/242/video/MvA4IHr_JOI/",
+      "sourceLabel": "ユーチュラ：YouTube制作Vlogの公開日と再生データ",
+      "originalUrl": "https://www.youtube.com/watch?v=MvA4IHr_JOI",
+      "published": "2026-11-09",
+      "checked": "2026-12-03",
+      "views": null,
+      "likes": null,
+      "evidence": "dated-video-record",
+      "shape": "手持ちのキャップの上から合わせて耳を覆う編み物。フライトキャップのように帽子本体は編まない。",
+      "note": "くまみきのYouTube Vlogは2026-11-09公開。2026-12-02 19:33時点24,063回再生・216いいね。Vlogであり完全な編み方チュートリアルとは扱わない。10月末からの別作者による制作継続を示す。"
+    },
+    {
+      "id": "hooded-scarf-viv-2026-11",
+      "groupId": "sophie-hood-style",
+      "name": "大きな三角形から編むフード付きマフラー",
+      "english": "Sophie Hood-Inspired Crochet Hooded Scarf",
+      "category": "帽子・頭",
+      "region": "海外・英語圏",
+      "tags": [
+        "Sophie Hood inspired",
+        "フード",
+        "マフラー",
+        "三角形",
+        "かぎ針"
+      ],
+      "firstYear": 2026,
+      "status": "past",
+      "sourceType": "article",
+      "sourceUrl": "https://nlab.itmedia.co.jp/cont/articles/4100251/",
+      "sourceLabel": "ねとらぼ 2026-11-17 Instagram制作動画の紹介",
+      "published": "2026-11-17",
+      "checked": "2026-12-03",
+      "views": null,
+      "likes": null,
+      "evidence": "contemporary-coverage",
+      "shape": "大きな三角形の編み地をつなぎ、頭にかぶれるフードと首に巻く長い先端を一体に仕立てる。",
+      "note": "VivCrochetsはPetiteKnitのSophie Hoodから着想を得た別デザインと明記。原作Sophie Hoodそのものには紐付けず、既存の類似フードスタイル群に分類。個別再生数未確認。"
     }
   ],
   "trendYears": {
@@ -2216,7 +2354,9 @@ window.AMIMONO_DATA = {
       "star-bottle-holder-ichigo-2026",
       "folded-square-christmas-tree-2026",
       "strawberry-square-lunedi777-2026",
-      "cupcake-motif-lunedi777-2026"
+      "cupcake-motif-lunedi777-2026",
+      "sheep-bonnet-rino-2026",
+      "crochet-scrunchie-rohitha-2026-11"
     ]
   },
   "observations": [
@@ -2387,25 +2527,37 @@ window.AMIMONO_DATA = {
       "itemIds": [
         "overcap-earflaps-nlab-2026-11",
         "strawberry-square-lunedi777-2026",
-        "cupcake-motif-lunedi777-2026"
+        "cupcake-motif-lunedi777-2026",
+        "sheep-bonnet-rino-2026",
+        "crochet-scrunchie-rohitha-2026-11",
+        "bouquet-blanket-osmanthus-tsumugi-2026-11",
+        "hooded-scarf-viv-2026-11"
       ],
-      "summary": "11月5日時点で、11月に話題化したことと制作動画を両方確認できた作品はありません。 11月5日の編み物専門紹介記事でキャップに重ねる編みフードのInstagram投稿が13万再生・2100いいね以上と確認。10月の記事の後も話題継続が見られる。ただし11月のピークは未確認。 11月の公式参加型CALでいちご・カップケーキ柄モチーフが公開された（流行規模は未確認）。",
+      "summary": "11月はキャップ用後付け耳当ての制作継続、シュシュと花束ブランケットの再注目、垂れ耳ひつじボンネットの高反響、フード付きマフラーの作品紹介を、公式CALの新作公開と区別して収録。",
       "highlights": [
-        "調査時点では0件。過去作品の継続人気と11月固有の流行を混同しない。",
         "11月5日の編み物専門紹介記事でキャップに重ねる編みフードのInstagram投稿が13万再生・2100いいね以上と確認。10月の記事の後も話題継続が見られる。ただし11月のピークは未確認。",
-        "11月3日と19日、フェリシモ公式の編み物フェスタCALでいちご・カップケーキ柄モチーフの無料編み図が公開。参加型企画の新作公開であり個別作品のバズを示すものではない。"
+        "11月3日と19日、フェリシモ公式の編み物フェスタCALでいちご・カップケーキ柄モチーフの無料編み図が公開。参加型企画の新作公開であり個別作品のバズを示すものではない。",
+        "11月24日のインド作家によるフリルシュシュのInstagram投稿は記事時点260万回以上再生・4万6000件以上のいいね。定番シュシュの新しい反響であり別種類にはしない。",
+        "11月28日の羊の垂れ耳ベビーボンネットはInstagramで86万9000回以上再生・1万件以上のいいね。",
+        "11月17日のキンモクセイ花束ブランケットは制作動画4万4000回以上再生。既存の花束変形構造に統合。",
+        "11月9日公開のくまみきの後付けキャップ耳当てVlogと11月17日のSophie Hood着想フードマフラー紹介を、継続制作・作品紹介として区別。"
       ],
-      "basis": "2026-11-05公開記事により同月時点の注目を確認。10月公開の同構造作品の記事と区別し、11月の新しい反響根拠を採用。",
+      "basis": "同時期のSNS投稿反響を伝える11月17・24・28日の記事、11月9日公開の制作者Vlog、既存の11月5日記事、フェリシモ公式の新作公開を区別。再生数は記事時点の累計であり月間増加ではない。",
       "evidenceLinks": [
         "https://trilltrill.jp/articles/5082491",
         "https://www.lovecrafts.com/en-us/blogs/articles-us/ear-warming-makes",
         "https://www.moderndailyknitting.com/community/jumping-on-a-trend/",
         "https://nlab.itmedia.co.jp/cont/articles/4077822/",
         "https://www.felissimo.co.jp/couturier/blog/event/knitting-festival/post-37134/",
-        "https://www.felissimo.co.jp/couturier/blog/event/knitting-festival/post-37136/"
+        "https://www.felissimo.co.jp/couturier/blog/event/knitting-festival/post-37136/",
+        "https://nlab.itmedia.co.jp/cont/articles/4103055/",
+        "https://nlab.itmedia.co.jp/cont/articles/4096091/",
+        "https://nlab.itmedia.co.jp/cont/articles/4094074/",
+        "https://yutura.net/channel/242/video/MvA4IHr_JOI/",
+        "https://nlab.itmedia.co.jp/cont/articles/4100251/"
       ],
       "undisplayedTrends": [],
-      "evidenceGrade": "mixed"
+      "evidenceGrade": "mixed-contemporary-social-response"
     },
     {
       "month": "2026-12",
@@ -2490,7 +2642,7 @@ window.AMIMONO_DATA = {
       ]
     },
     "2026": {
-      "summary": "2026年は花束ブランケットが10月の専門記事で再紹介。クロシェバケットハットは2026年のファッション記事で再注目。その他の作品は公開日が確認できた制作動画や継続注目の参考であり、年内急上昇を個別に検証したものではない。 10月29日のModern Daily Knittingでキャップ用の着脱式耳当ての小規模流行も言及。 ブティック社の10月21日付秋冬小物特集は定番の継続的な制作候補と花モチーフの2wayイヤーマフ兼つけ衿を紹介（急上昇を示すデータではない）。 2026年5月のマーガレット型収納式ボトルホルダーと7〜8月の貝殻型収納式ボトルホルダーは、同時代の制作動画と専門記事で反響を確認。11月5日にはキャップ用後付けニットフードがInstagramで話題になったとの記事を確認。 11月3日・19日のフェリシモ公式CAL新作（いちご・カップケーキ）は参加型企画の公開記録。12月2日は正方形モチーフから折るクリスマスツリーの動画が専門記事で紹介され、累計26万再生以上の反響が記録された。韓国K-공감の8月6日記事にはトマトバッグとメタリック糸のジェリーシューズの制作例があるが個別流行は未確認。",
+      "summary": "2026年は花束ブランケットが10月の専門記事で再紹介。クロシェバケットハットは2026年のファッション記事で再注目。その他の作品は公開日が確認できた制作動画や継続注目の参考であり、年内急上昇を個別に検証したものではない。 10月29日のModern Daily Knittingでキャップ用の着脱式耳当ての小規模流行も言及。 ブティック社の10月21日付秋冬小物特集は定番の継続的な制作候補と花モチーフの2wayイヤーマフ兼つけ衿を紹介（急上昇を示すデータではない）。 2026年5月のマーガレット型収納式ボトルホルダーと7〜8月の貝殻型収納式ボトルホルダーは、同時代の制作動画と専門記事で反響を確認。11月5日にはキャップ用後付けニットフードがInstagramで話題になったとの記事を確認。 11月3日・19日のフェリシモ公式CAL新作（いちご・カップケーキ）は参加型企画の公開記録。12月2日は正方形モチーフから折るクリスマスツリーの動画が専門記事で紹介され、累計26万再生以上の反響が記録された。韓国K-공감の8月6日記事にはトマトバッグとメタリック糸のジェリーシューズの制作例があるが個別流行は未確認。 11月の実際の投稿反響として、インド作家のフリルシュシュ260万再生超、羊耳ボンネット86.9万再生超を同時代記事で確認。花束ブランケット（11月17日記事）・キャップ用イヤーフラップ（11月9日制作Vlog）は既存構造の継続注目として分類。",
       "sources": [
         "https://www.dailycrochet.com/crochet-flower-bouquet-blanket-video-tutorial/",
         "https://www.whowhatwear.com/fashion/celebrity-style/crochet-bucket-hat-trend-zoe-kravitz",
@@ -2503,7 +2655,12 @@ window.AMIMONO_DATA = {
         "https://nlab.itmedia.co.jp/cont/articles/4083527/",
         "https://www.felissimo.co.jp/couturier/blog/event/knitting-festival/post-37134/",
         "https://www.felissimo.co.jp/couturier/blog/event/knitting-festival/post-37136/",
-        "https://gonggam.korea.kr/newsContentView.es?code_cd=&content=NC002&mid=a10206000000&news_id=7fac558a-2749-4e11-a40f-d102823e7159&section_id=NCCD_CULTURE"
+        "https://gonggam.korea.kr/newsContentView.es?code_cd=&content=NC002&mid=a10206000000&news_id=7fac558a-2749-4e11-a40f-d102823e7159&section_id=NCCD_CULTURE",
+        "https://nlab.itmedia.co.jp/cont/articles/4103055/",
+        "https://nlab.itmedia.co.jp/cont/articles/4096091/",
+        "https://nlab.itmedia.co.jp/cont/articles/4094074/",
+        "https://yutura.net/channel/242/video/MvA4IHr_JOI/",
+        "https://nlab.itmedia.co.jp/cont/articles/4100251/"
       ]
     }
   }
