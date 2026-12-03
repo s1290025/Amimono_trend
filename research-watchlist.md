@@ -199,3 +199,21 @@
 
 ### 表示の是正
 `index.html` の期間代表選定を調整。同グループに過去の制作動画がある場合も、月・年で明示した該当期間の検証資料を優先して掲載。資料が期間末時点で公開されていない場合だけ同グループの当時公開済み資料にフォールバックする。日付不明資料を過去へ遡らせることはしない。
+
+## 2026-12-03 追加調査：過去の各年の流行を補強（11月以外）
+
+### 年別へ採用した時点整合する資料
+- **2017 Virus Shawl / ウイルスショール**：Lion Brandの2017-03-07公開記事 https://www.lionbrand.com/community/blog/community-spotlight-catch-virus/ で模様がオンラインで広く流通したこと、2016〜2017年の複数の着用・制作投稿を確認。ドイツWoolpedia発の扇形レース模様。図鑑と2017年に追加。2017年記事を2016年のタイルに流用しない。
+- **2022 グラニースクエア再流行・気温ブランケット再注目**：Lion Brandの2022-04-04文化レポート https://www.prnewswire.com/news-releases/the-lion-brand-2022-culture-report-highlights-the-top-10-trends-in-knitting-and-crocheting-301516432.html で両者を明示。既存の `granny-square` と `temperature-blanket` グループに追加資料を作り、2022年に各1種類掲載。メーカーによる年間傾向のまとめであり、月ごとの人気や作品の初出を意味しない。
+- **2023 ヘキサゴンカーディガン**：YouTube `KtA4oseKsWI` が2023-10-01公開で、六角形2枚からカーディガンを作る制作動画と確認。https://www.youtube.com/watch?v=KtA4oseKsWI 。同年の代表動画をこの公開済み資料に変更、元の日本語制作動画は履歴に残す。Simply Crochet 151号 https://pocketmags.com/simply-crochet-magazine/151/articles/put-a-hexi-on-you が**後年**Google Trendsの2023年1月急増・10月ピークを分析。ただし後年雑誌ページを2023年時点の表示資料には使わない。
+- **2024 ブックスリーブ／Crochet Book Sleeve**：Primaが2024-05-13更新の記事 https://www.prima.co.uk/craft/crochet/a42953575/book-sleeves/ で、SNSで大きなトレンドになったと記述。大きなグラニースクエアを折って本を入れる封筒型。図鑑と2024年年別に追加。記事の初回公開日は不明だが5月13日までに存在したことは確認。
+
+### 図鑑のみ（流行の時点証拠が不足）
+- **2018 Saffron Pillowghan**：Heidi Yatesの2018年10月号原作 https://www.ilikecrochet.com/magazine/crochet-afghan-patterns/saffron-pillowghan/ 。縞柄ブランケットをポケットに収納するとクッションになる。後年の『2018年ベスト50』に載るが、そのランキング記事の正確な公開日が不明。日単位の `published:null` を維持し、2018年年別には遡及させない。
+- **2019 Azalea Poncho**：Nazanin Fardの2019年2月号原作 https://www.ilikecrochet.com/magazine/crochet-shawl-patterns/azalea-poncho/ 。花を含む四角いレースモチーフをつなぐポンチョ。後年の『2019年ベスト50』は**2020年2月号にも掲載**されており、2019年末の証拠としては不適格。図鑑だけに載せる。
+
+### 今後の重点
+- **2018〜2021年の当時公開された流行報道**をさらに探す。後年のまとめ記事を過去の当時公開資料として扱わない。
+- **2026年1〜9月の各月**における人気上昇や複数作者の制作例を探す。制作動画の公開月だけではバズ月と見なさない。9月は公開動画があっても月間反響が不確かなものが多い。
+- **2025年と2026年の再流行**は、以前登録した作品の動画と後年の再紹介記事を同じ `groupId` に残して、各時期に適切な情報源を表示する。
+- 2026年以外の月別配列は現行仕様では未作成。単一動画の投稿日を流行月に偽装せず、同時代の資料を確保してから拡張する。
