@@ -165,3 +165,18 @@
 - チュリョと一般のフライトキャップは耳当てが共通するだけで同一型にしない。民族衣装の由来を単なるファッションの流行と読み替えない。
 - ローシトゥッドの実作者の制作解説動画、原作パターンを収集。2017年のNancy Bush `Aire's Gloves` は同技法の作家デザイン例：https://www.ravelry.com/patterns/library/aires-gloves-to-knit 。日単位の公開日は未確認。
 - 旧来の2026年1〜11月月別記録は維持。**今回の月別追加は0件**。作品別の特定月の話題化が明確でないものを追加しない。
+
+## 2026-12-03 調査（12月の話題・公式CAL・韓国の珍しい制作例）
+
+### 登録した5種類
+- **四角い編み地を折るクリスマスツリー**（`folded-square-christmas-tree-2026`）：ポルトガル語で「quadradinho da vovó」と呼ばれる正方形のかぎ針編みを折り、縫って装飾する立体ツリー。2026-12-02公開のねとらぼ記事で元の制作動画 `woQOOtoN7uk` を紹介し、累計26万回以上の再生、9000件以上の高評価を報告。**YouTube動画自身の公開日は未確認のため、記事リンクと記事日付を `sourceUrl` / `published` に採用**。2026年12月月別と年別へ。https://nlab.itmedia.co.jp/cont/articles/4083527/ ・ https://www.youtube.com/watch?v=woQOOtoN7uk 。記事掲載＝12月に動画再生数が急増したことではない。
+- **ストロベリー・モチーフ**（`strawberry-square-lunedi777-2026`）：フェリシモ編み物フェスタの参加型CAL第1弾。Lunedi777による配色でいちご模様を編み込む。2026-11-03公式発表・同13日更新。https://www.felissimo.co.jp/couturier/blog/event/knitting-festival/post-37134/ 。公式ポイント解説動画 https://www.youtube.com/watch?v=FdmWKf2thvQ は**部分解説**のためパターン記事を代表資料に採用。
+- **カップケーキ・モチーフ**（`cupcake-motif-lunedi777-2026`）：同CAL第2弾、玉編みのホイップクリーム。2026-11-19公式発表、26日更新。https://www.felissimo.co.jp/couturier/blog/event/knitting-festival/post-37136/ 。いちごとは別モチーフ。上記2件を2026年11月月別・2026年年別に掲載。ただし**流行件数ではなく参加型企画の新作公開**。
+- **ミニトマトのモチーフつなぎバッグ**（`korean-cherry-tomato-bag-2026`）と**メタリック糸のジェリーシューズ**（`korean-metallic-crochet-jelly-shoes-2026`）：韓国政府政策週刊誌K-공감 2026-08-06の読者実作例。https://gonggam.korea.kr/newsContentView.es?code_cd=&content=NC002&mid=a10206000000&news_id=7fac558a-2749-4e11-a40f-d102823e7159&section_id=NCCD_CULTURE 。日本語名は説明的な訳。**両作品それぞれのSNS流行や動画投稿日は未確認**なので図鑑のみに掲載。
+
+### 旧作品との照合と継続課題
+- 11月24日にはインド在住のRohitha Crochet & Amigurumiによる赤白フリルシュシュがInstagram累計260万回以上再生・4万6000件以上のいいねと報道。https://nlab.itmedia.co.jp/cont/articles/4096091/ 。**色や縁取りが違うシュシュは既存の `crochet-scrunchie` と同一構造**なので新たな種類は増やさず、追跡候補とする。
+- 11月17日のVivCrochetsフード付きマフラーは、作者自らSophie Hoodから着想を得たと述べるため原作PetiteKnitの同一パターンとはしない。https://nlab.itmedia.co.jp/cont/articles/4100251/ 。既存の `sophie-hood-style` と構造比較を行ってから資料追加を判断する。
+- 韓国のトマトバッグとジェリーシューズの原作者パターン、制作動画、再生数は未確認。靴の実用強度や滑り止め性能も未検証。
+- ポルトガル語のクリスマスツリー元動画 `woQOOtoN7uk` の公開日と動画内で紹介する構造の細部は継続確認。元動画のサムネイルを記事用画像と誤対応しない。
+- Pinterestは使用していない。海外探索は国・地域を網羅できておらず、次回はインドの伝統的な紐付き袋や東南アジアの作家原典を優先する。
