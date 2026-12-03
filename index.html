@@ -17,7 +17,7 @@
 <section class="pane" id="library"><div class="controls"><input id="search" type="search" aria-label="作品検索" placeholder="作品名・形・英語名で検索"><select id="scope" aria-label="作品の分類"><option value="">すべての作品</option><option value="discovery">名前や形が特徴的</option><option value="trending">流行した作品</option><option value="classic">定番作品</option></select><select id="cat" aria-label="カテゴリー"><option value="">すべての種類</option></select></div><div class="count" id="resultCount"></div><div class="cards" id="allCards"></div></section>
 </main></div>
 <footer><div class="wrap">Amimono Trend · 画像・作品の権利は各作者に帰属します。</div></footer>
-<script src="./data.js?v=20261203-discovery9"></script>
+<script src="./data.js?v=20261203-trends10"></script>
 <script>
 (function(){
 "use strict";
@@ -76,8 +76,12 @@ function periodItems(ids,cutoff){
  return Array.from(selected).map(function(key){
   var candidates=items.filter(function(x){return groupKey(x)===key&&availableByDate(x,cutoff)});
   if(!candidates.length)return null;
-  var best=candidates[0];
-  candidates.forEach(function(x){if(betterVideo(x,best))best=x});
+  // 期間の記録が明示的に指定した資料を優先し、過去公開の無関係な代表動画で上書きしない。
+  // その時点ではまだ未公開・日付不明の指定資料しかない場合は、同じ作品の公開済み資料へフォールバック。
+  var preferred=candidates.filter(function(x){return ids.includes(x.id)});
+  var pool=preferred.length?preferred:candidates;
+  var best=pool[0];
+  pool.forEach(function(x){if(betterVideo(x,best))best=x});
   var canonical=items.find(function(x){return groupKey(x)===key&&x.canonicalName})||items.find(function(x){return groupKey(x)===key});
   return Object.assign({},best,{name:canonical.canonicalName||canonical.name,groupId:key,sourceCount:candidates.length});
  }).filter(Boolean);
