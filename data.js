@@ -1,7 +1,7 @@
 // 調査元の動画・作品を保持。月別・年別は時期における話題、継続人気、注目動画の参考一覧。
 // 動画公開月と流行のピークは同一ではない。具体的な根拠は trendEvidence と observations.evidenceLinks を参照。
 window.AMIMONO_DATA = {
-  "updated": "2026-11-05",
+  "updated": "2026-12-03",
   "items": [
     {
       "id": "flight-cap-sakura",
@@ -1988,6 +1988,157 @@ window.AMIMONO_DATA = {
       "evidence": "contemporary-maker-example",
       "shape": "小さな白菜と大根の形を糸で立体的に編んだキーチェーン。野菜の葉や白い根をデフォルメしたあみぐるみ。",
       "note": "聯合ニュース2026-08-18記事中に実際の制作例を掲載。作品別の大流行を証明する記事ではないため月別や年別のランキングには入れない。制作動画は未確認。"
+    },
+    {
+      "checked": "2026-12-03",
+      "views": null,
+      "likes": null,
+      "featured": false,
+      "id": "folded-square-christmas-tree-2026",
+      "groupId": "folded-granny-square-christmas-tree",
+      "canonicalName": "正方形を折るクリスマスツリー",
+      "name": "折りたたみスクエア・クリスマスツリー",
+      "english": "Folded Crochet Square Christmas Tree / Árvore de Natal de quadradinho",
+      "category": "雑貨",
+      "region": "ブラジル・ポルトガル語圏",
+      "tags": [
+        "クリスマス",
+        "四角モチーフ",
+        "グラニースクエア",
+        "折り畳み",
+        "ツリー",
+        "árvore de natal",
+        "quadradinho da vovó"
+      ],
+      "firstYear": 2026,
+      "status": "past",
+      "sourceType": "article",
+      "sourceUrl": "https://nlab.itmedia.co.jp/cont/articles/4083527/",
+      "sourceLabel": "ねとらぼ 2026年12月2日付紹介（ポルトガル語の制作動画）",
+      "originalUrl": "https://www.youtube.com/watch?v=woQOOtoN7uk",
+      "published": "2026-12-02",
+      "evidence": "contemporary-video-attention",
+      "shape": "緑の正方形の編み地を三角形に折って縫い、ビーズやリボンを飾ると立体的なクリスマスツリーのオーナメントになる。",
+      "note": "2026-12-02付記事がYouTube制作動画26万回以上再生・9000件以上の高評価を確認。動画自身の公開年月日は未確認のため記事を日付の根拠とする。累計再生数は12月の急増数ではない。動画ID woQOOtoN7uk。"
+    },
+    {
+      "checked": "2026-12-03",
+      "views": null,
+      "likes": null,
+      "featured": false,
+      "id": "strawberry-square-lunedi777-2026",
+      "groupId": "strawberry-motif-lunedi777",
+      "canonicalName": "ストロベリーのかぎ針モチーフ",
+      "name": "いちご模様の編み物CALモチーフ",
+      "english": "Strawberry Crochet Motif / CAL ①",
+      "category": "雑貨",
+      "region": "日本",
+      "tags": [
+        "いちご",
+        "ストロベリー",
+        "CAL",
+        "モチーフ",
+        "スクエア",
+        "2色編み",
+        "Lunedi777"
+      ],
+      "firstYear": 2026,
+      "status": "candidate",
+      "sourceType": "pattern",
+      "sourceUrl": "https://www.felissimo.co.jp/couturier/blog/event/knitting-festival/post-37134/",
+      "sourceLabel": "フェリシモ・クチュリエ公式 2026年11月3日公開無料編み図",
+      "published": "2026-11-03",
+      "evidence": "official-pattern-release",
+      "shape": "四角いかぎ針モチーフの中に赤いイチゴが浮かぶ多色模様。段ごとに糸色を切り替えて果実の形を作る。",
+      "note": "編み物フェスタ2026のCAL①。公式の無料編み図とポイント解説動画あり。11月の企画発表を示すもので、単体のSNS大流行を示すものではない。動画 https://www.youtube.com/watch?v=FdmWKf2thvQ は補助説明であり原作の完全な動画編み図ではない。"
+    },
+    {
+      "checked": "2026-12-03",
+      "views": null,
+      "likes": null,
+      "featured": false,
+      "id": "cupcake-motif-lunedi777-2026",
+      "groupId": "cupcake-motif-lunedi777",
+      "canonicalName": "カップケーキのかぎ針モチーフ",
+      "name": "カップケーキの編み物CALモチーフ",
+      "english": "Cupcake Crochet Motif / CAL ②",
+      "category": "雑貨",
+      "region": "日本",
+      "tags": [
+        "カップケーキ",
+        "ホイップ",
+        "玉編み",
+        "CAL",
+        "モチーフ",
+        "Lunedi777"
+      ],
+      "firstYear": 2026,
+      "status": "candidate",
+      "sourceType": "pattern",
+      "sourceUrl": "https://www.felissimo.co.jp/couturier/blog/event/knitting-festival/post-37136/",
+      "sourceLabel": "フェリシモ・クチュリエ公式 2026年11月19日公開無料編み図",
+      "published": "2026-11-19",
+      "evidence": "official-pattern-release",
+      "shape": "丸みのある正方形モチーフの中央に、立体的な玉編みでホイップクリームを表現したカップケーキを編み込む。",
+      "note": "編み物フェスタ2026のCAL②。11月19日発表、11月26日更新。作品自体の流行規模は未確認。いちごの第1弾とは異なる絵柄・凹凸構造の公式別作品。"
+    },
+    {
+      "checked": "2026-12-03",
+      "views": null,
+      "likes": null,
+      "featured": false,
+      "id": "korean-cherry-tomato-bag-2026",
+      "groupId": "korean-tomato-patchwork-bag",
+      "name": "ミニトマトのモチーフつなぎバッグ",
+      "english": "Cherry Tomato Crochet Motif Bag / 방울토마토 뜨개 가방",
+      "category": "バッグ・収納",
+      "region": "韓国",
+      "tags": [
+        "방울토마토",
+        "トマト",
+        "モチーフつなぎ",
+        "夏",
+        "野菜",
+        "韓国"
+      ],
+      "firstYear": 2026,
+      "status": "discovery",
+      "sourceType": "article",
+      "sourceUrl": "https://gonggam.korea.kr/newsContentView.es?code_cd=&content=NC002&mid=a10206000000&news_id=7fac558a-2749-4e11-a40f-d102823e7159&section_id=NCCD_CULTURE",
+      "sourceLabel": "韓国政府政策週刊誌K-공감 2026年8月6日掲載の実制作例",
+      "published": "2026-08-06",
+      "evidence": "contemporary-maker-example",
+      "shape": "赤いミニトマトの実を表したかぎ針モチーフを何枚もつなぎ、赤が点在するトート型のバッグにした作品。",
+      "note": "韓国の2026年夏のかぎ針編み文化を紹介する公的記事内の実作品。作者の編み図やYouTube制作動画は未確認。トマト柄の単独流行を証明する資料ではない。"
+    },
+    {
+      "checked": "2026-12-03",
+      "views": null,
+      "likes": null,
+      "featured": false,
+      "id": "korean-metallic-crochet-jelly-shoes-2026",
+      "groupId": "crochet-jelly-shoes",
+      "name": "メタリック糸で編むジェリーシューズ",
+      "english": "Crochet Jelly Shoes / 메탈실 뜨개 젤리슈즈",
+      "category": "衣類・靴",
+      "region": "韓国",
+      "tags": [
+        "젤리슈즈",
+        "シューズ",
+        "メタリック",
+        "サンダル",
+        "夏",
+        "韓国"
+      ],
+      "firstYear": 2026,
+      "status": "discovery",
+      "sourceType": "article",
+      "sourceUrl": "https://gonggam.korea.kr/newsContentView.es?code_cd=&content=NC002&mid=a10206000000&news_id=7fac558a-2749-4e11-a40f-d102823e7159&section_id=NCCD_CULTURE",
+      "sourceLabel": "韓国政府政策週刊誌K-공감 2026年8月6日掲載の実制作例",
+      "published": "2026-08-06",
+      "evidence": "contemporary-maker-example",
+      "shape": "光沢のあるメタリック糸をかぎ針で編み、足の甲を覆う透け感のあるジェリーシューズ風の靴を作る。",
+      "note": "韓国公的媒体の実作者制作例。耐久性・滑りやすさ・屋外使用の安全性は検証していない。2026年8月に個別の靴が急上昇したという根拠ではない。"
     }
   ],
   "trendYears": {
@@ -2062,7 +2213,10 @@ window.AMIMONO_DATA = {
       "discovery-catbeanie",
       "foldable-margaret-bottle-2026-article",
       "seashell-foldable-bottle-tsumugi-2026",
-      "star-bottle-holder-ichigo-2026"
+      "star-bottle-holder-ichigo-2026",
+      "folded-square-christmas-tree-2026",
+      "strawberry-square-lunedi777-2026",
+      "cupcake-motif-lunedi777-2026"
     ]
   },
   "observations": [
@@ -2231,22 +2385,42 @@ window.AMIMONO_DATA = {
     {
       "month": "2026-11",
       "itemIds": [
-        "overcap-earflaps-nlab-2026-11"
+        "overcap-earflaps-nlab-2026-11",
+        "strawberry-square-lunedi777-2026",
+        "cupcake-motif-lunedi777-2026"
       ],
-      "summary": "11月5日時点で、11月に話題化したことと制作動画を両方確認できた作品はありません。 11月5日の編み物専門紹介記事でキャップに重ねる編みフードのInstagram投稿が13万再生・2100いいね以上と確認。10月の記事の後も話題継続が見られる。ただし11月のピークは未確認。",
+      "summary": "11月5日時点で、11月に話題化したことと制作動画を両方確認できた作品はありません。 11月5日の編み物専門紹介記事でキャップに重ねる編みフードのInstagram投稿が13万再生・2100いいね以上と確認。10月の記事の後も話題継続が見られる。ただし11月のピークは未確認。 11月の公式参加型CALでいちご・カップケーキ柄モチーフが公開された（流行規模は未確認）。",
       "highlights": [
         "調査時点では0件。過去作品の継続人気と11月固有の流行を混同しない。",
-        "11月5日の編み物専門紹介記事でキャップに重ねる編みフードのInstagram投稿が13万再生・2100いいね以上と確認。10月の記事の後も話題継続が見られる。ただし11月のピークは未確認。"
+        "11月5日の編み物専門紹介記事でキャップに重ねる編みフードのInstagram投稿が13万再生・2100いいね以上と確認。10月の記事の後も話題継続が見られる。ただし11月のピークは未確認。",
+        "11月3日と19日、フェリシモ公式の編み物フェスタCALでいちご・カップケーキ柄モチーフの無料編み図が公開。参加型企画の新作公開であり個別作品のバズを示すものではない。"
       ],
       "basis": "2026-11-05公開記事により同月時点の注目を確認。10月公開の同構造作品の記事と区別し、11月の新しい反響根拠を採用。",
       "evidenceLinks": [
         "https://trilltrill.jp/articles/5082491",
         "https://www.lovecrafts.com/en-us/blogs/articles-us/ear-warming-makes",
         "https://www.moderndailyknitting.com/community/jumping-on-a-trend/",
-        "https://nlab.itmedia.co.jp/cont/articles/4077822/"
+        "https://nlab.itmedia.co.jp/cont/articles/4077822/",
+        "https://www.felissimo.co.jp/couturier/blog/event/knitting-festival/post-37134/",
+        "https://www.felissimo.co.jp/couturier/blog/event/knitting-festival/post-37136/"
       ],
       "undisplayedTrends": [],
-      "evidenceGrade": "contemporary-social-report"
+      "evidenceGrade": "mixed"
+    },
+    {
+      "month": "2026-12",
+      "itemIds": [
+        "folded-square-christmas-tree-2026"
+      ],
+      "summary": "12月2日の専門記事で、正方形のかぎ針編みを折って立体クリスマスツリーにする動画が取り上げられた。動画公開月と流行ピークは未確認。",
+      "highlights": [
+        "記事執筆時の動画累計26万回以上再生、9000件以上の高評価。12月の増加分ではない。"
+      ],
+      "basis": "12月2日公開記事で作品構造・元YouTube動画・反響を確認。動画そのものの投稿日は別途確認が必要。",
+      "evidenceGrade": "contemporary-coverage",
+      "evidenceLinks": [
+        "https://nlab.itmedia.co.jp/cont/articles/4083527/"
+      ]
     }
   ],
   "trendEvidence": {
@@ -2316,7 +2490,7 @@ window.AMIMONO_DATA = {
       ]
     },
     "2026": {
-      "summary": "2026年は花束ブランケットが10月の専門記事で再紹介。クロシェバケットハットは2026年のファッション記事で再注目。その他の作品は公開日が確認できた制作動画や継続注目の参考であり、年内急上昇を個別に検証したものではない。 10月29日のModern Daily Knittingでキャップ用の着脱式耳当ての小規模流行も言及。 ブティック社の10月21日付秋冬小物特集は定番の継続的な制作候補と花モチーフの2wayイヤーマフ兼つけ衿を紹介（急上昇を示すデータではない）。 2026年5月のマーガレット型収納式ボトルホルダーと7〜8月の貝殻型収納式ボトルホルダーは、同時代の制作動画と専門記事で反響を確認。11月5日にはキャップ用後付けニットフードがInstagramで話題になったとの記事を確認。",
+      "summary": "2026年は花束ブランケットが10月の専門記事で再紹介。クロシェバケットハットは2026年のファッション記事で再注目。その他の作品は公開日が確認できた制作動画や継続注目の参考であり、年内急上昇を個別に検証したものではない。 10月29日のModern Daily Knittingでキャップ用の着脱式耳当ての小規模流行も言及。 ブティック社の10月21日付秋冬小物特集は定番の継続的な制作候補と花モチーフの2wayイヤーマフ兼つけ衿を紹介（急上昇を示すデータではない）。 2026年5月のマーガレット型収納式ボトルホルダーと7〜8月の貝殻型収納式ボトルホルダーは、同時代の制作動画と専門記事で反響を確認。11月5日にはキャップ用後付けニットフードがInstagramで話題になったとの記事を確認。 11月3日・19日のフェリシモ公式CAL新作（いちご・カップケーキ）は参加型企画の公開記録。12月2日は正方形モチーフから折るクリスマスツリーの動画が専門記事で紹介され、累計26万再生以上の反響が記録された。韓国K-공감の8月6日記事にはトマトバッグとメタリック糸のジェリーシューズの制作例があるが個別流行は未確認。",
       "sources": [
         "https://www.dailycrochet.com/crochet-flower-bouquet-blanket-video-tutorial/",
         "https://www.whowhatwear.com/fashion/celebrity-style/crochet-bucket-hat-trend-zoe-kravitz",
@@ -2325,7 +2499,11 @@ window.AMIMONO_DATA = {
         "https://onlineshop.boutique-sha.co.jp/blogs/magazine/261019",
         "https://nlab.itmedia.co.jp/cont/articles/3828338/",
         "https://nlab.itmedia.co.jp/cont/articles/3957336/",
-        "https://nlab.itmedia.co.jp/cont/articles/4077822/"
+        "https://nlab.itmedia.co.jp/cont/articles/4077822/",
+        "https://nlab.itmedia.co.jp/cont/articles/4083527/",
+        "https://www.felissimo.co.jp/couturier/blog/event/knitting-festival/post-37134/",
+        "https://www.felissimo.co.jp/couturier/blog/event/knitting-festival/post-37136/",
+        "https://gonggam.korea.kr/newsContentView.es?code_cd=&content=NC002&mid=a10206000000&news_id=7fac558a-2749-4e11-a40f-d102823e7159&section_id=NCCD_CULTURE"
       ]
     }
   }
