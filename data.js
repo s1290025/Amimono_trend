@@ -2277,6 +2277,202 @@ window.AMIMONO_DATA = {
       "evidence": "contemporary-coverage",
       "shape": "大きな三角形の編み地をつなぎ、頭にかぶれるフードと首に巻く長い先端を一体に仕立てる。",
       "note": "VivCrochetsはPetiteKnitのSophie Hoodから着想を得た別デザインと明記。原作Sophie Hoodそのものには紐付けず、既存の類似フードスタイル群に分類。個別再生数未確認。"
+    },
+    {
+      "id": "virus-shawl-lion-brand-2017",
+      "groupId": "virus-shawl",
+      "canonicalName": "ウイルスショール",
+      "name": "ウイルス・ショール（Virus Shawl）",
+      "english": "Virus Shawl / Virustuch",
+      "category": "衣類",
+      "region": "ドイツ・英語圏",
+      "tags": [
+        "ショール",
+        "三角",
+        "レース",
+        "扇形",
+        "Virus Shawl",
+        "Virustuch"
+      ],
+      "firstYear": 2017,
+      "status": "past",
+      "sourceType": "article",
+      "sourceUrl": "https://www.lionbrand.com/community/blog/community-spotlight-catch-virus/",
+      "sourceLabel": "Lion Brand 2017-03-07 公式コミュニティ記事",
+      "published": "2017-03-07",
+      "checked": "2026-12-03",
+      "views": null,
+      "likes": null,
+      "evidence": "contemporary-community-trend",
+      "shape": "扇形の穴あき模様を何段も繰り返して三角に広げるレース調ショール。名前は模様が編み手の間に『感染』するほど広がったことに由来。",
+      "note": "Lion Brand記事が多数の編み手に広がったと記し、2016〜2017年当時のInstagram作品を複数掲載。原デザインはドイツWoolpediaと記述。過去の2016年流行は示唆されるが、この2017年記事を2016年に遡及使用しない。"
+    },
+    {
+      "id": "saffron-pillowghan-2018",
+      "groupId": "pocket-pillowghan",
+      "canonicalName": "ポケット収納式ピローガン",
+      "name": "Saffron Pillowghan（クッションになるブランケット）",
+      "english": "Saffron Pillowghan / Pocket Folding Blanket",
+      "category": "雑貨",
+      "region": "米国・英語圏",
+      "tags": [
+        "2way",
+        "ピローガン",
+        "クッション",
+        "ブランケット",
+        "収納ポケット",
+        "変形"
+      ],
+      "firstYear": 2018,
+      "status": "past",
+      "sourceType": "pattern",
+      "sourceUrl": "https://www.ilikecrochet.com/magazine/crochet-afghan-patterns/saffron-pillowghan/",
+      "sourceLabel": "I Like Crochet 2018年10月号・Heidi Yates原作パターン",
+      "published": null,
+      "checked": "2026-12-03",
+      "views": null,
+      "likes": null,
+      "evidence": "original-2018-pattern-and-retrospective-editor-choice",
+      "shape": "カラフルな横縞のひざ掛けを畳んで一体型ポケットに収納すると、ソファ用クッションに変化する。広げてクッションを入れれば枕付きブランケットにもなる。",
+      "note": "2018年10月号で発表。後に同誌『2018年ベスト50』にも選出されたが年末ランキング記事自体の公開日は2019年以降の可能性があり未確定。原ページの日単位の公開日不明のため2018年の年別には入れない。"
+    },
+    {
+      "id": "azalea-poncho-2019",
+      "groupId": "azalea-motif-poncho",
+      "name": "アザレア・モチーフポンチョ",
+      "english": "Azalea Poncho",
+      "category": "衣類",
+      "region": "米国・英語圏",
+      "tags": [
+        "花",
+        "アザレア",
+        "四角モチーフ",
+        "ポンチョ",
+        "つなぎ"
+      ],
+      "firstYear": 2019,
+      "status": "discovery",
+      "sourceType": "pattern",
+      "sourceUrl": "https://www.ilikecrochet.com/magazine/crochet-shawl-patterns/azalea-poncho/",
+      "sourceLabel": "I Like Crochet 2019年2月号・Nazanin Fard原作パターン",
+      "published": null,
+      "checked": "2026-12-03",
+      "views": null,
+      "likes": null,
+      "evidence": "original-pattern",
+      "shape": "レースの花を内包するグラニースクエアを複数つなげて作る、脇に結び紐がある透け感のあるポンチョ。",
+      "note": "2019年2月号の原作。2020年2月号掲載の『2019年人気パターン』まとめで名前が挙がるが、その後年の資料を2019年に遡及採用しない。2019年の流行時期・規模は未確定。"
+    },
+    {
+      "id": "book-sleeve-prima-2024",
+      "groupId": "granny-square-book-sleeve",
+      "canonicalName": "グラニースクエアのブックスリーブ",
+      "name": "本を包むブックスリーブ",
+      "english": "Crochet Book Sleeve / Granny Square Book Sleeve",
+      "category": "雑貨",
+      "region": "英国・英語圏",
+      "tags": [
+        "本",
+        "ブックスリーブ",
+        "本のケース",
+        "グラニースクエア",
+        "封筒",
+        "プレゼント"
+      ],
+      "firstYear": 2024,
+      "status": "past",
+      "sourceType": "article",
+      "sourceUrl": "https://www.prima.co.uk/craft/crochet/a42953575/book-sleeves/",
+      "sourceLabel": "Prima 2024-05-13更新：SNSトレンドと制作手順",
+      "published": "2024-05-13",
+      "checked": "2026-12-03",
+      "views": null,
+      "likes": null,
+      "evidence": "contemporary-craft-trend",
+      "shape": "大きな正方形のグラニースクエアを封筒のように畳んで綴じ、文庫や本を入れて保護するポケット状のケース。",
+      "note": "Primaは2024年5月13日時点でSNSで人気の作品と明記し、同じ形の作り方を掲載。元記事の初出日は不明なので最終更新日2024-05-13を公開時点の上限として採用。"
+    },
+    {
+      "id": "hexagon-cardigan-viral-2023-video",
+      "groupId": "hexagon-cardigan",
+      "name": "六角形2枚で作るバズ・カーディガン",
+      "english": "Viral Hexagon Crochet Cardigan",
+      "category": "衣類",
+      "region": "英語圏",
+      "tags": [
+        "六角形",
+        "ヘキサゴン",
+        "カーディガン",
+        "六角形2枚",
+        "2023"
+      ],
+      "firstYear": 2023,
+      "status": "past",
+      "sourceType": "video",
+      "sourceUrl": "https://www.youtube.com/watch?v=KtA4oseKsWI",
+      "videoId": "KtA4oseKsWI",
+      "channel": "YouTube制作動画（作者名未照合）",
+      "published": "2023-10-01",
+      "checked": "2026-12-03",
+      "views": null,
+      "likes": null,
+      "evidence": "contemporary-viral-tutorial",
+      "shape": "六角形に編んだ2枚のパネルをそれぞれ折って袖付きの半身とし、背中でつなぐカーディガン。",
+      "note": "YouTubeページの2023-10-01公開を確認。専門誌Simply Crochet 151号は検索トレンドが2023年1月に広がり、10月がピークだったと後年分析。後年記事は時点以前の資料として扱わない。"
+    },
+    {
+      "id": "granny-square-lion-brand-2022",
+      "groupId": "granny-square",
+      "name": "2022年のグラニースクエア再注目",
+      "english": "Granny Square Revival 2022",
+      "category": "雑貨",
+      "region": "英語圏",
+      "tags": [
+        "グラニースクエア",
+        "レトロ",
+        "Y2K",
+        "2022",
+        "再流行"
+      ],
+      "firstYear": 2022,
+      "status": "past",
+      "sourceType": "article",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/the-lion-brand-2022-culture-report-highlights-the-top-10-trends-in-knitting-and-crocheting-301516432.html",
+      "sourceLabel": "Lion Brand 2022-04-04 年間トレンドレポート",
+      "published": "2022-04-04",
+      "checked": "2026-12-03",
+      "views": null,
+      "likes": null,
+      "evidence": "industry-trend-report",
+      "shape": "中央から四角く広がる基本モチーフを色違いで作り、バッグ、カーディガン、ブランケットなどにつなげる伝統的な編み方。",
+      "note": "同レポートがレトロモチーフとしてグラニースクエアの人気拡大を記録。2015年以前から続く伝統的手法の2022年再流行であり新作ではない。"
+    },
+    {
+      "id": "temperature-blanket-lion-brand-2022",
+      "groupId": "temperature-blanket",
+      "name": "2022年の気温ブランケット注目",
+      "english": "Temperature Blanket 2022 Revival",
+      "category": "雑貨",
+      "region": "英語圏",
+      "tags": [
+        "気温ブランケット",
+        "一年",
+        "色替え",
+        "2022",
+        "再流行"
+      ],
+      "firstYear": 2019,
+      "status": "past",
+      "sourceType": "article",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/the-lion-brand-2022-culture-report-highlights-the-top-10-trends-in-knitting-and-crocheting-301516432.html",
+      "sourceLabel": "Lion Brand 2022-04-04 年間トレンドレポート",
+      "published": "2022-04-04",
+      "checked": "2026-12-03",
+      "views": null,
+      "likes": null,
+      "evidence": "industry-trend-report",
+      "shape": "日々の気温に対応した色糸を1日分ずつ編み足し、一年分の気温変化を縞模様として記録するブランケット。",
+      "note": "Lion Brandの2022年年間トレンド10選に掲載。既存の気温ブランケットと同一構造。2022年に初登場したとはしない。"
     }
   ],
   "trendYears": {
@@ -2291,7 +2487,8 @@ window.AMIMONO_DATA = {
     "2017": [
       "pussyhat-2017-article",
       "octopus-preemie-2017-article",
-      "hooded-owl-blanket-2017"
+      "hooded-owl-blanket-2017",
+      "virus-shawl-lion-brand-2017"
     ],
     "2018": [
       "octopus-preemie-2018-article"
@@ -2307,7 +2504,9 @@ window.AMIMONO_DATA = {
     ],
     "2022": [
       "bucket-hat-2021",
-      "granny-cardigan-2022"
+      "granny-cardigan-2022",
+      "granny-square-lion-brand-2022",
+      "temperature-blanket-lion-brand-2022"
     ],
     "2023": [
       "hexagon-cardigan-2023",
@@ -2318,7 +2517,8 @@ window.AMIMONO_DATA = {
       "discovery-balaclava",
       "classic-scrunchie",
       "classic-pouch",
-      "tulip-pouch-sakura-2024"
+      "tulip-pouch-sakura-2024",
+      "book-sleeve-prima-2024"
     ],
     "2025": [
       "crochet-tote-2025",
@@ -2592,24 +2792,27 @@ window.AMIMONO_DATA = {
       ]
     },
     "2017": {
-      "summary": "1月のWomen's Marchでピンクの猫耳帽子が広まり、タコのあみぐるみの制作・寄贈活動も各地で報道。両者は異なる文脈で注目された。 フクロウのフード付きブランケットは2017年2月2日の現地報道で原作者のFacebook投稿が2,500万回以上再生されたと確認。YouTubeの再生数ではない。",
+      "summary": "1月のWomen's Marchでピンクの猫耳帽子が広まり、タコのあみぐるみの制作・寄贈活動も各地で報道。両者は異なる文脈で注目された。 フクロウのフード付きブランケットは2017年2月2日の現地報道で原作者のFacebook投稿が2,500万回以上再生されたと確認。YouTubeの再生数ではない。 2017年3月7日のLion BrandコミュニティでVirus Shawlがオンラインで広がっていると明記。2016年の投稿例もあるが2017記事を2016年の時点資料にはしない。",
       "sources": [
         "https://crafthouston.org/2017/03/case-study-pussyhat/",
         "https://www.abc.net.au/news/2017-08-11/touch-of-an-octopus-gives-comfort-to-premature-babies/8790688",
         "https://www.ptbocanada.com/journal/2017/2/2/a-lakefield-womans-hooded-owl-blanket-has-gone-viral-around-the-world",
-        "https://www.ravelry.com/patterns/library/bulky--quick-hooded-owl-blanket"
+        "https://www.ravelry.com/patterns/library/bulky--quick-hooded-owl-blanket",
+        "https://www.lionbrand.com/community/blog/community-spotlight-catch-virus/"
       ]
     },
     "2018": {
-      "summary": "2017年からのタコのあみぐるみ制作活動が2018年にもシンガポールで報道。製品ブームとは異なる継続的な地域活動。",
+      "summary": "2017年からのタコのあみぐるみ制作活動が2018年にもシンガポールで報道。製品ブームとは異なる継続的な地域活動。 2018年10月号のSaffron Pillowghanはクッションに変わる収納式ブランケットとして実在確認。ただし日単位公開日が不明なので年別の表示には追加せず図鑑のみ。",
       "sources": [
-        "https://cnalifestyle.channelnewsasia.com/singapore/volunteers-crochet-octopus-for-premature-babies-215046"
+        "https://cnalifestyle.channelnewsasia.com/singapore/volunteers-crochet-octopus-for-premature-babies-215046",
+        "https://www.ilikecrochet.com/magazine/crochet-afghan-patterns/saffron-pillowghan/"
       ]
     },
     "2019": {
-      "summary": "日々の気温を色で記録する気温ブランケットの制作例が2019年6月の報道でSNSの反響とともに紹介された。",
+      "summary": "日々の気温を色で記録する気温ブランケットの制作例が2019年6月の報道でSNSの反響とともに紹介された。 2019年2月号Azalea Poncho原作を確認。2020年に2019年の人気作品として振り返られているが、年末までの同時代流行証拠は不足。図鑑のみ。",
       "sources": [
-        "https://www.abc.net.au/news/2019-06-09/woman-crochets-blanket-with-temperature-for-each-day-of-year/11189178"
+        "https://www.abc.net.au/news/2019-06-09/woman-crochets-blanket-with-temperature-for-each-day-of-year/11189178",
+        "https://www.ilikecrochet.com/magazine/crochet-shawl-patterns/azalea-poncho/"
       ]
     },
     "2020": {
@@ -2621,15 +2824,23 @@ window.AMIMONO_DATA = {
       ]
     },
     "2022": {
-      "summary": "かぎ針編みのバケットハットは2022年のファッション誌で流行として紹介。グラニースクエア衣類の動画公開は参考情報（人気の規模は未検証）。",
+      "summary": "かぎ針編みのバケットハットは2022年のファッション誌で流行として紹介。グラニースクエア衣類の動画公開は参考情報（人気の規模は未検証）。 2022年4月4日のLion Brand年間トレンドレポートがグラニースクエアの再流行と気温ブランケットの注目を紹介。従来のバケットハットとあわせ、2022年の編み物文化の傾向を補強。",
       "sources": [
-        "https://www.vogue.com/slideshow/crochet-bucket-hats"
+        "https://www.vogue.com/slideshow/crochet-bucket-hats",
+        "https://www.prnewswire.com/news-releases/the-lion-brand-2022-culture-report-highlights-the-top-10-trends-in-knitting-and-crocheting-301516432.html"
+      ]
+    },
+    "2023": {
+      "summary": " 10月1日公開のヘキサゴンカーディガン制作動画を追加確認。Simply Crochet誌の後年分析では2023年1月に検索が急増、10月ピークという記述があるが、後年の資料を2023年時点の代表資料にはしない。",
+      "sources": [
+        "https://www.youtube.com/watch?v=KtA4oseKsWI"
       ]
     },
     "2024": {
-      "summary": "かぎ針編みの作品候補を記録。チューリップ巾着は2024年4月の公開動画を確認。作品ごとの2024年流行時期・規模は未検証。",
+      "summary": "かぎ針編みの作品候補を記録。チューリップ巾着は2024年4月の公開動画を確認。作品ごとの2024年流行時期・規模は未検証。 2024年5月13日更新のPrima記事がグラニースクエアを折るブックスリーブをSNSで人気と紹介し、原形に対応する手順も掲載。",
       "sources": [
-        "https://www.youtube.com/watch?v=aibKU1lAluc"
+        "https://www.youtube.com/watch?v=aibKU1lAluc",
+        "https://www.prima.co.uk/craft/crochet/a42953575/book-sleeves/"
       ]
     },
     "2025": {
