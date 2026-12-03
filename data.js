@@ -2509,7 +2509,7 @@ window.AMIMONO_DATA = {
       "temperature-blanket-lion-brand-2022"
     ],
     "2023": [
-      "hexagon-cardigan-2023",
+      "hexagon-cardigan-viral-2023-video",
       "discovery-catbeanie"
     ],
     "2024": [
