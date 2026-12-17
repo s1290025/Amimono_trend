@@ -179,5 +179,5 @@ window.AMIMONO_DATA = [
   {"name":"リアルな心臓のあみぐるみ","english":"Crochet anatomical heart","videoId":"jcfrjXVshBA"},
   {"name":"巨大クラゲの帽子","english":"Crochet giant jellyfish hat","videoId":"z2tI2b9CMj4"},
   {"name":"バタフライカーディガン","english":"Monarch Butterfly Cardigan","videoId":"8sT7ou3ewzY","aliases":["蝶の羽カーディガン","蝶々カーディガン"]},
-  {"name":"温度ブランケット","english":"Temperature Blanket","videoId":"NVSjCnNPS9k","aliases":["気温ブランケット","テンペラチャーブランケット"]}
+  {"name":"温度ブランケット","english":"Temperature Blanket","videoId":"zFdv_-DJz04","aliases":["気温ブランケット","テンペラチャーブランケット"]}
 ];
