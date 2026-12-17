@@ -287,7 +287,7 @@ window.AMIMONO_DATA = [
   {"name":"リュックサック","english":"Crochet Backpack","videoId":"f-gUr5KEj-g"},
   {"name":"封筒型クラッチバッグ","english":"Crochet Envelope Clutch","videoId":"iAZvKHD6oXY"},
   {"name":"ファスナー付きペンケース","english":"Crochet Zipper Pencil Case","videoId":"MQv3MNWbb4I"},
-  {"name":"カメラケース","english":"Crochet Camera Pouch","videoId":"dCzkSn-i5dw"},
+  {"name":"カメラ型ポーチ","english":"Crochet Retro Camera-Shaped Pouch","videoId":"dCzkSn-i5dw"},
   {"name":"扇子カバー","english":"Crochet Folding Fan Case","videoId":"YtesR8Nskds"},
   {"name":"アクリルスタンドケースカバー","english":"Crochet Acrylic Stand Case Cover","videoId":"tiI11Oi8A68","aliases":["アクスタケース"]},
   {"name":"猫耳缶バッジカバー","english":"Crochet Cat Ear Button Badge Cover","videoId":"xC6tIHTi1ic"},
