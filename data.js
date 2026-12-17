@@ -177,5 +177,6 @@ window.AMIMONO_DATA = [
   {"name":"口から物を入れる魚のポーチ","english":"Crochet fish mouth pouch","videoId":"-ziF_uigAZU"},
   {"name":"メガネをかけるカエル","english":"Crochet frog glasses holder","videoId":"5jEpj-1PQ9A"},
   {"name":"リアルな心臓のあみぐるみ","english":"Crochet anatomical heart","videoId":"jcfrjXVshBA"},
-  {"name":"巨大クラゲの帽子","english":"Crochet giant jellyfish hat","videoId":"z2tI2b9CMj4"}
+  {"name":"巨大クラゲの帽子","english":"Crochet giant jellyfish hat","videoId":"z2tI2b9CMj4"},
+  {"name":"バタフライカーディガン","english":"Monarch Butterfly Cardigan","videoId":"8sT7ou3ewzY","aliases":["蝶の羽カーディガン","蝶々カーディガン"]}
 ];
