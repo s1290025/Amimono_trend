@@ -9,7 +9,7 @@ window.AMIMONO_DATA = [
   {"name":"前結びメッシュトップス","english":"Tie-Front Crochet Mesh Top","videoId":"i5fiJP0gz1s","aliases":["メッシュトップス"]},
   {"name":"ホーボーバッグ","english":"Crochet Hobo Bag","videoId":"wssTNoojSQg","aliases":["ショルダーバッグ"]},
   {"name":"イヤーウォーマー","english":"Crochet Ear Warmer","videoId":"gu3884-tTdA","aliases":["耳当て","ヘッドバンド"]},
-  {"name":"キャップ用の後付け耳当て","english":"Cozy Earflap Headband for a Cap / Tie-on Earflaps","videoId":"rimppemU0-M","aliases":["キャップ用イヤーマフ","キャップの耳当て","イヤーフラップ","キャップ用イヤーウォーマー"]},
+  {"name":"キャップ用イヤーマフ（後付け耳当て）","english":"Cozy Earflap Headband for a Cap / Tie-on Earflaps","videoId":"rimppemU0-M","aliases":["キャップ用の後付け耳当て","キャップの耳当て","イヤーフラップ","キャップ用イヤーウォーマー"]},
   {"name":"マーメイドブランケット","english":"Mermaid Tail Blanket","videoId":"5s8hH8-6IK0","aliases":["人魚のしっぽブランケット"]},
   {"name":"クロシェバケットハット","english":"Crochet Bucket Hat","videoId":"ps7lSAG1nIg"},
   {"name":"ヘキサゴンカーディガン","english":"Hexagon Cardigan","videoId":"H4wvR4_j-Q8","aliases":["六角形カーディガン"]},
