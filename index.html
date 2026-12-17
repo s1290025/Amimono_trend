@@ -24,15 +24,13 @@ main{padding:25px 0 60px}
 .tile-link:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 .thumb{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#eef0eb}
 .body{display:flex;flex-direction:column;flex:1;gap:3px;padding:10px 11px}
-.tile:not(.has-thumb) .body{justify-content:center;min-height:124px}
 h2{font-size:14px;line-height:1.4;overflow-wrap:anywhere;margin:0}
 .en{font-size:11px;color:var(--muted);margin:0;overflow-wrap:anywhere}
-.source{font-size:11px;color:var(--accent);margin-top:4px}
 .empty{padding:40px 0;text-align:center;color:var(--muted)}
 footer{border-top:1px solid var(--line);padding:20px 0;font-size:12px;color:var(--muted)}
 @media(max-width:1000px){.cards{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:780px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:650px){.wrap{padding:0 14px}.top{align-items:stretch;flex-direction:column;gap:10px;padding:14px 0}input{width:100%}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}main{padding:16px 0 40px}.body{padding:10px}.tile:not(.has-thumb) .body{min-height:126px}h2{font-size:14px}}
+@media(max-width:650px){.wrap{padding:0 14px}.top{align-items:stretch;flex-direction:column;gap:10px;padding:14px 0}input{width:100%}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}main{padding:16px 0 40px}.body{padding:10px}h2{font-size:14px}}
 </style>
 </head>
 <body>
@@ -45,7 +43,7 @@ footer{border-top:1px solid var(--line);padding:20px 0;font-size:12px;color:var(
 <p class="empty" id="empty" role="status" hidden></p>
 </main></div>
 <footer><div class="wrap">Amimono Trend · 画像・作品の権利は各作者に帰属します。</div></footer>
-<script src="./data.js?v=20261217-200ideas"></script>
+<script src="./data.js?v=20261217-clean"></script>
 <script>
 (function(){
 "use strict";
@@ -59,55 +57,42 @@ if(!data||!Array.isArray(data.items)){
  return;
 }
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-function safeUrl(v){
- try{const url=new URL(v);return ["https:","http:"].includes(url.protocol)?url.href:"";}catch(e){return "";}
+const items=data.items.filter(x=>/^[A-Za-z0-9_-]{11}$/.test(x.videoId||""));
+const failed=new Set();
+function tile(x){
+ const url="https://www.youtube.com/watch?v="+x.videoId;
+ const thumb="https://i.ytimg.com/vi/"+x.videoId+"/hqdefault.jpg";
+ return '<article class="tile" data-video-id="'+esc(x.videoId)+'"><a class="tile-link" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer" aria-label="'+esc(x.name+' — YouTube')+'">'+
+ '<img class="thumb" loading="lazy" decoding="async" src="'+esc(thumb)+'" alt="">'+
+ '<div class="body"><h2>'+esc(x.name)+'</h2>'+(x.english?'<p class="en">'+esc(x.english)+'</p>':'')+'</div></a></article>';
 }
-function videoUrl(x){return /^[A-Za-z0-9_-]{11}$/.test(x.videoId||"")?"https://www.youtube.com/watch?v="+x.videoId:"";}
-function isVideo(x){return !!videoUrl(x)&&!["article","pattern","search"].includes(x.sourceType);}
-function sourceUrl(x){return isVideo(x)?videoUrl(x):safeUrl(x.sourceUrl)||videoUrl(x);}
-function sourceLabel(x){return isVideo(x)?"YouTube":x.sourceType==="article"?"紹介記事":x.sourceType==="pattern"?"編み図・作品ページ":x.sourceType==="search"?"YouTube検索（資料未確認）":"作品ページ";}
-function score(x){return [x.sourceType==="search"?0:1,isVideo(x)?1:0,typeof x.views==="number"?1:0,x.views||0,x.likes||0,x.featured?1:0];}
-function better(a,b){
- const x=score(a),y=score(b);
- for(let i=0;i<x.length;i++)if(x[i]!==y[i])return x[i]>y[i];
- if(!isVideo(a)&&!isVideo(b))return (a.published||"")>(b.published||"");
- return false;
-}
-const grouped=new Map();
-for(const x of data.items){
- const key=x.groupId||x.id;
- if(!grouped.has(key))grouped.set(key,[]);
- grouped.get(key).push(x);
-}
-function tile(group){
- const candidates=group.filter(x=>sourceUrl(x));
- if(!candidates.length)return "";
- const best=candidates.reduce((a,b)=>better(b,a)?b:a);
- const canonical=group.find(x=>x.canonicalName)||group[0];
- const name=canonical.canonicalName||canonical.name||best.name;
- const english=canonical.english||best.english;
- const url=sourceUrl(best);
- const thumb=isVideo(best)?"https://i.ytimg.com/vi/"+best.videoId+"/hqdefault.jpg":"";
- const label=sourceLabel(best);
- return '<article class="tile'+(thumb?' has-thumb':'')+'"><a class="tile-link" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer" aria-label="'+esc(name+" — "+label)+'">'+
- (thumb?'<img class="thumb" loading="lazy" src="'+esc(thumb)+'" alt="" onerror="this.closest(\'article\').classList.remove(\'has-thumb\');this.remove()">':'')+
- '<div class="body"><h2>'+esc(name)+'</h2>'+(english?'<p class="en">'+esc(english)+'</p>':'')+
- (thumb?'':'<span class="source">'+esc(label)+' ↗</span>')+'</div></a></article>';
-}
-const groups=Array.from(grouped.values());
 function searchable(x){
- return [x.name,x.canonicalName,x.english,x.shape,x.category,x.channel,...(x.tags||[])].join(" ").normalize("NFKC").toLocaleLowerCase();
+ return [x.name,x.english,x.shape,x.channel,...(x.aliases||[])].join(" ").normalize("NFKC").toLocaleLowerCase();
 }
+function removeUnavailable(img){
+ const card=img.closest(".tile");
+ if(!card)return;
+ failed.add(card.dataset.videoId);
+ card.remove();
+ if(!grid.children.length){
+  empty.textContent="表示できる作品がありません。";
+  empty.hidden=false;
+ }
+}
+// A missing thumbnail never leaves a text-only tile. A page reload can retry temporary network errors.
+grid.addEventListener("error",event=>{
+ if(event.target.matches("img.thumb"))removeUnavailable(event.target);
+},true);
+grid.addEventListener("load",event=>{
+ if(event.target.matches("img.thumb")&&event.target.naturalWidth<160)removeUnavailable(event.target);
+},true);
 function render(){
  const query=search.value.trim().normalize("NFKC").toLocaleLowerCase();
  const terms=query.split(/\s+/).filter(Boolean);
- const visible=groups.filter(group=>{
-  const content=group.map(searchable).join(" ");
-  return terms.every(term=>content.includes(term));
- });
+ const visible=items.filter(x=>!failed.has(x.videoId)&&terms.every(term=>searchable(x).includes(term)));
  grid.innerHTML=visible.map(tile).join("");
  empty.textContent="該当する作品がありません。";
- empty.hidden=!!grid.innerHTML;
+ empty.hidden=visible.length>0;
 }
 search.addEventListener("input",render);
 render();
